@@ -12,7 +12,7 @@ var maxHops = 15
 
 func main() {
 	timeout := flag.Duration("timeout", 5*time.Second, "timeout per query")
-	ipv6 := flag.Bool("ipv6", false, "can query in ipv6")
+	ipv6 := flag.Bool("ipv", false, "can query in ipv6")
 	flag.Parse()
 
 	if flag.NArg() < 1 {
